@@ -1,0 +1,247 @@
+@{
+    ViewData["Title"] = "Zentrix CRM";
+    ViewData["IsLandingPage"] = true;
+    ViewData["PageCss"] = "~/css/site.css";
+    ViewData["PageJs"] = "~/js/site.js";
+}
+
+<div class="landing-page">
+    <header class="landing-header">
+        <div class="glass-nav">
+            <a class="brand" href="#top" aria-label="Zentrix CRM home">
+                <span class="brand-mark">
+                    <img src="~/assets/logo.png" alt="Zentrix CRM logo" class="brand-logo" />
+                </span>
+                <span class="brand-text">Zentrix CRM</span>
+            </a>
+
+            <nav class="nav-links" aria-label="Main navigation">
+                <a href="#features">Features</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#about">About</a>
+            </nav>
+
+            <div class="nav-cta">
+                <a class="btn btn-ghost" asp-area="Identity" asp-page="/Account/Login">Login</a>
+                <a class="btn btn-solid" href="#pricing">Get Started</a>
+            </div>
+        </div>
+    </header>
+
+    <main id="top">
+        <section class="hero section-wrap">
+            <div class="hero-copy">
+                <p class="eyebrow">Multi-tenant CRM, built for modern teams</p>
+                <h1 class="hero-title">
+                    <span>Manage Your</span>
+                    <span>Sales</span>
+                    <span>Like a Pro</span>
+                </h1>
+                <p class="lead">
+                    A powerful multi-tenant CRM platform to manage leads, deals, and customers
+                    efficiently - all in one beautifully unified workspace.
+                </p>
+
+                <div class="hero-actions">
+                    <a class="btn btn-solid btn-with-icon" href="#pricing">
+                        <span>Start Free Trial</span>
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                    <a class="btn btn-ghost btn-with-icon" href="#about">
+                        <i class="fa-regular fa-circle-play" aria-hidden="true"></i>
+                        <span>Book Demo</span>
+                    </a>
+                </div>
+
+                <div class="social-proof">
+                    <div class="avatar-stack">
+                        <img src="https://i.pravatar.cc/48?img=47" alt="User" class="avatar" />
+                        <img src="https://i.pravatar.cc/48?img=12" alt="User" class="avatar" />
+                        <img src="https://i.pravatar.cc/48?img=32" alt="User" class="avatar" />
+                        <img src="https://i.pravatar.cc/48?img=68" alt="User" class="avatar" />
+                    </div>
+                    <p class="social-proof-text">Trusted by <strong>12,000+</strong> sales teams worldwide</p>
+                </div>
+            </div>
+
+            <div class="hero-visual dashboard-visual">
+                <img class="dashboard-image" src="~/assets/dashboard.jpg" alt="Zentrix CRM dashboard preview" />
+            </div>
+        </section>
+
+        <section id="features" class="section-wrap section-center">
+            <p class="section-label">Features</p>
+            <h2>Everything yo<span class="gradient-text">u need to close<br />more deals</span></h2>
+            <p class="section-subtitle">A complete toolkit designed for sales teams that move fast and ship faster.</p>
+
+            <div class="feature-grid">
+                <article class="card">
+                    <span class="card-icon"><i class="fa-solid fa-users"></i></span>
+                    <h3>Lead Management</h3>
+                    <p>Capture, qualify, and nurture leads through customizable stages with automated workflows.</p>
+                </article>
+                <article class="card">
+                    <span class="card-icon"><i class="fa-solid fa-table-columns"></i></span>
+                    <h3>Deal Pipeline</h3>
+                    <p>Drag-and-drop kanban boards give your team complete visibility into every opportunity.</p>
+                </article>
+                <article class="card">
+                    <span class="card-icon"><i class="fa-solid fa-building-lock"></i></span>
+                    <h3>Multi-Tenant Architecture</h3>
+                    <p>Enterprise-ready isolation across organizations, workspaces, and teams — out of the box.</p>
+                </article>
+                <article class="card">
+                    <span class="card-icon"><i class="fa-solid fa-shield-halved"></i></span>
+                    <h3>Role-Based Access</h3>
+                    <p>Granular permissions and SSO ensure the right people see the right data, always.</p>
+                </article>
+                <article class="card">
+                    <span class="card-icon"><i class="fa-solid fa-bolt"></i></span>
+                    <h3>Real-Time Updates</h3>
+                    <p>Live sync across devices keeps your entire team on the same page, every second.</p>
+                </article>
+                <article class="card">
+                    <span class="card-icon"><i class="fa-solid fa-chart-bar"></i></span>
+                    <h3>Analytics Dashboard</h3>
+                    <p>Beautiful, actionable reports that turn raw activity into pipeline intelligence.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section-wrap section-center how-it-works-section">
+            <p class="section-label">How It Works</p>
+            <h2>From first <span class="gradient-text">touch to closed-won</span></h2>
+
+            <div class="steps">
+                <article class="step-item">
+                    <div class="step-icon-wrap">
+                        <span class="step-icon" aria-hidden="true"><i class="fa-solid fa-user-plus"></i></span>
+                        <span class="step-badge">1</span>
+                    </div>
+                    <h3>Add Leads</h3>
+                    <p>Import contacts or capture leads from any source - forms, email, and integrations.</p>
+                </article>
+                <article class="step-item">
+                    <div class="step-icon-wrap">
+                        <span class="step-icon" aria-hidden="true"><i class="fa-solid fa-arrow-trend-up"></i></span>
+                        <span class="step-badge">2</span>
+                    </div>
+                    <h3>Track Deals</h3>
+                    <p>Move opportunities through your pipeline with full visibility and AI-powered insights.</p>
+                </article>
+                <article class="step-item">
+                    <div class="step-icon-wrap">
+                        <span class="step-icon" aria-hidden="true"><i class="fa-solid fa-trophy"></i></span>
+                        <span class="step-badge">3</span>
+                    </div>
+                    <h3>Convert to Customers</h3>
+                    <p>Close deals faster and onboard customers with automated handoffs and workflows.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="pricing" class="section-wrap section-center pricing-section">
+            <p class="section-label">Pricing</p>
+            <h2>Simple, transparent pricing</h2>
+            <p class="section-subtitle">Start free. Upgrade when you are ready. No hidden fees.</p>
+
+            <div class="pricing-grid">
+                <article class="price-card">
+                    <h3>Free</h3>
+                    <p class="price-copy">Perfect for individuals getting started.</p>
+                    <p class="price"><span>$0</span> forever</p>
+                    <a class="btn btn-ghost w-100" href="#">Start Free</a>
+                    <ul>
+                        <li>Up to 3 users</li>
+                        <li>500 contacts</li>
+                        <li>Basic pipeline</li>
+                        <li>Email support</li>
+                    </ul>
+                </article>
+
+                <article class="price-card featured">
+                    <p class="pill">Popular</p>
+                    <h3>Pro</h3>
+                    <p class="price-copy">For growing sales teams that need more.</p>
+                    <p class="price"><span>$29</span> /user / month</p>
+                    <a class="btn btn-solid w-100" href="#">Start Free Trial</a>
+                    <ul>
+                        <li>Unlimited contacts</li>
+                        <li>Advanced automation</li>
+                        <li>Custom pipelines</li>
+                        <li>Analytics dashboard</li>
+                        <li>Priority support</li>
+                    </ul>
+                </article>
+
+                <article class="price-card">
+                    <h3>Enterprise</h3>
+                    <p class="price-copy">Built for organizations operating at scale.</p>
+                    <p class="price"><span>Custom</span> tailored</p>
+                    <a class="btn btn-ghost w-100" href="#">Contact Sales</a>
+                    <ul>
+                        <li>SSO and advanced security</li>
+                        <li>Dedicated success manager</li>
+                        <li>Custom integrations</li>
+                        <li>SLA guarantees</li>
+                        <li>Multi-region hosting</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section id="about" class="section-wrap section-center">
+            <p class="section-label">Loved by teams</p>
+            <h2>What our customers say</h2>
+
+            <div class="testimonial-grid">
+                <article class="quote-card">
+                    <p class="quote">"Zentrix replaced three tools and tripled our pipeline visibility. The multi-tenant setup made rolling it out across regions effortless."</p>
+                    <p class="author">Sarah Chen</p>
+                    <p class="role">VP Sales, Northwind</p>
+                </article>
+                <article class="quote-card">
+                    <p class="quote">"Beautiful product. Our reps actually log activities now. That alone paid for itself in the first month."</p>
+                    <p class="author">Marcus Reid</p>
+                    <p class="role">Founder, Loop Labs</p>
+                </article>
+                <article class="quote-card">
+                    <p class="quote">"The role-based controls are best-in-class. Finally a CRM our security team approved without weeks of back-and-forth."</p>
+                    <p class="author">Aisha Patel</p>
+                    <p class="role">RevOps Lead, Helio</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="landing-footer">
+        <div class="footer-grid section-wrap">
+            <div>
+                <p class="footer-brand">Zentrix CRM</p>
+                <p>The multi-tenant CRM platform built for modern sales teams.</p>
+            </div>
+            <div>
+                <p class="footer-title">Product</p>
+                <a href="#features">Features</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#">Changelog</a>
+            </div>
+            <div>
+                <p class="footer-title">Company</p>
+                <a href="#about">About</a>
+                <a href="#about">Customers</a>
+                <a href="#">Careers</a>
+            </div>
+            <div>
+                <p class="footer-title">Legal</p>
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">Security</a>
+            </div>
+        </div>
+        <div class="footer-bottom section-wrap">
+            <span>© 2026 Zentrix CRM. All rights reserved.</span>
+            <span>Built with care. Designed for scale.</span>
+        </div>
+    </footer>
+</div>  

@@ -1,0 +1,11 @@
+[phases.setup]
+nixPkgs = ["dotnet-sdk_10"]
+
+[phases.build]
+cmds = [
+  "dotnet restore Zentrix-CRM/Zentrix-CRM.csproj",
+  "dotnet publish Zentrix-CRM/Zentrix-CRM.csproj -c Release -o Zentrix-CRM/out"
+]
+
+[start]
+cmd = "cd Zentrix-CRM/out && dotnet Zentrix-CRM.dll --urls http://0.0.0.0:$PORT"

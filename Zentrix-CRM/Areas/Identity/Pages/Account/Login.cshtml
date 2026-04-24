@@ -1,0 +1,100 @@
+@page
+@model LoginModel
+
+@{
+    ViewData["Title"] = "Log in";
+    ViewData["PageCss"] = "~/css/login.css";
+    ViewData["PageJs"] = "~/js/login.js";
+    ViewData["HideChrome"] = true;
+}
+
+<div class="auth-page">
+    <div class="auth-shell">
+        <section class="auth-brand">
+            <a class="auth-branding" href="/" aria-label="Zentrix CRM home">
+                <span class="auth-logo-mark">
+                    <img src="~/assets/logo.png" alt="Zentrix CRM logo" class="auth-logo-image" />
+                </span>
+                <span class="auth-logo-text">Zentrix CRM</span>
+            </a>
+
+            <div class="auth-brand-copy">
+                <p class="eyebrow auth-eyebrow">Secure access</p>
+                <h1>Welcome back</h1>
+                <p class="auth-lead">
+                    Sign in to continue managing leads, deals, and customers in one beautifully unified workspace.
+                </p>
+            </div>
+
+            <ul class="auth-points">
+                <li>Multi-tenant workspace security</li>
+                <li>Real-time sales pipeline visibility</li>
+                <li>Fast access across every device</li>
+            </ul>
+        </section>
+
+        <section class="auth-card">
+            <div class="auth-card__header">
+                <h2>Log in</h2>
+                <p>Use your email and password to access your account.</p>
+            </div>
+
+            <form id="account" method="post" class="auth-form">
+                <div asp-validation-summary="ModelOnly" class="text-danger auth-validation" role="alert"></div>
+
+                <div class="auth-field">
+                    <label asp-for="Input.Email" class="auth-field-label">
+                        <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                        Email Address
+                    </label>
+                    <input asp-for="Input.Email" class="form-control auth-input" autocomplete="username" aria-required="true" placeholder="name@example.com" />
+                    <span asp-validation-for="Input.Email" class="text-danger"></span>
+                </div>
+
+                <div class="auth-field">
+                    <label asp-for="Input.Password" class="auth-field-label">
+                        <i class="fa-solid fa-lock" aria-hidden="true"></i>
+                        Password
+                    </label>
+                    <div class="password-input-wrap">
+                        <input asp-for="Input.Password" id="passwordInput" class="form-control auth-input auth-input-password" autocomplete="current-password" aria-required="true" placeholder="password" />
+                        <button type="button" class="password-toggle" id="passwordToggle" aria-label="Show password" aria-controls="passwordInput" aria-pressed="false">
+                            <i class="fa-regular fa-eye" aria-hidden="true"></i>
+                        </button>
+                    </div>
+                    <span asp-validation-for="Input.Password" class="text-danger"></span>
+                </div>
+
+                <div class="checkbox mb-3 auth-checkbox">
+                    <label asp-for="Input.RememberMe" class="form-label">
+                        <input class="form-check-input" asp-for="Input.RememberMe" />
+                        @Html.DisplayNameFor(m => m.Input.RememberMe)
+                    </label>
+                </div>
+
+                <button id="login-submit" type="submit" class="btn btn-solid btn-xl w-100">Log in</button>
+
+                <div class="auth-links">
+                    <a id="forgot-password" asp-page="./ForgotPassword">Forgot your password?</a>
+                </div>
+            </form>
+
+            @if ((Model.ExternalLogins?.Count ?? 0) > 0)
+            {
+                <div class="auth-external">
+                    <h3>Use another service to log in</h3>
+                    <form id="external-account" asp-page="./ExternalLogin" asp-route-returnUrl="@Model.ReturnUrl" method="post" class="auth-external-buttons">
+                        @foreach (var provider in Model.ExternalLogins!)
+                        {
+                            <button type="submit" class="btn btn-ghost" name="provider" value="@provider.Name" title="Log in using your @provider.DisplayName account">@provider.DisplayName</button>
+                        }
+                    </form>
+                </div>
+            }
+        </section>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
